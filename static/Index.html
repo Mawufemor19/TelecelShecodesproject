@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="/static/style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Question Generator</title>
+    </head>
+    <body>
+        <div class="container">
+        <h1>Question Generator</h1>
+        <div class="welcome">
+            <h1>Welcome</h1>
+            <p>Create questions quickly by entering your subject and topic.</p>
+        </div>
+        <header>
+            <main>
+                <form method="POST" action="generate">
+                    <label for="Subject">Subject:</label> 
+                    <select id="subject" name="subject" class="input-field">
+                        <option value="Mathematics">Mathematics</option>
+                        <option value="Science">Science</option>
+                        <option value="English">English</option>
+                        <option value="Geography">Geography</option>
+                        <option value="Animals">Animals</option>
+                        <option value="Space">Space</option>
+                    </select>
+
+                    <br><br>
+                   
+                    <label for="topic">Topic:</label>
+                    <input
+                    type="text"
+                    id="topic"
+                    name="topic"
+                    placeholder="Enter topic"
+                    required
+                    <br><br>
+                    
+                    <br><br>
+                    <label for="questions">Number of Questions</label>
+                    <br><br>
+                    <input
+                    type="number"
+                    id="questions"
+                    name="num_questions"  
+                    min="1"
+                    max="20"  
+                    value="5"
+                    >
+
+
+                    <br><br>
+                    <button type="Submit">
+                        Generate Questions
+                    </button>
+
+                </form>
+
+            </main>
+            <footer>
+                <p>Florence Mawufemor Obuor</p>
+            </footer>
+        </header>
+
+    </body>
+</html>
+<!--RESULTS-->

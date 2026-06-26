@@ -1,0 +1,88 @@
+style.css
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #7b2cbf, #f8f7ff);
+
+}
+.input-field {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #2e302c;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.welcome {
+    color:blueviolet;
+    text-align: center;
+    margin-right: 50px;
+    width: 400px;
+}
+.welcome h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.welcome p {
+    font-size: 18px;
+    color: #9d2b97;
+}
+.container {
+    background: white;
+    width: 420px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: bold;
+}
+input {
+    width:100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+input:focus {
+    outline: none;
+    border-color: #7b2cbf;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background: #7b2cbf;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+button:hover {
+    background: #5a1a8b;
+}
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #777;
+}
